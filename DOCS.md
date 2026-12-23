@@ -3,7 +3,7 @@
 > **For FiveM for GTA V Enhanced only.**
 
 ## Overview
-Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, tow, salvage, garbage, mechanic, ambulance and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
+Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, tow, salvage, garbage, mechanic, estate agent, ambulance and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
 
 ## Requirements
 rsg-core 2.16.0 and oxmysql. Optional: rsg-economy, rsg-reputation, rsg-target, rsg-admin (log table), rsg-anticheat. Without rsg-reputation everybody has 0 points, so jobs with a `level` above 0 take nobody.
@@ -64,3 +64,6 @@ Channel `jobcentre`: `set rsg_webhook_jobcentre "https://discord.com/api/webhook
 
 ## Support
 https://buymeacoffee.com/rexshack · https://rexshack.tebex.store
+
+## 1.0.1: estate agents
+Added the job `realestate` (rsg-realestate). Requires rsg-core 2.17.0.

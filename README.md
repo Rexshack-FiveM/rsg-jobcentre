@@ -35,3 +35,6 @@ Logged: hiring (`Config.LogHire`), the weekly reports (`Config.LogReport`), revi
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
+
+## 1.0.1: estate agents
+Added the job `realestate` (rsg-realestate). Requires rsg-core 2.17.0.

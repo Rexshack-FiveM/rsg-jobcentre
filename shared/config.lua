@@ -21,6 +21,7 @@ Config.Jobs = {
     salvage   = { resource = 'rsg-salvage',  duty = 'IsOnShift', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     garbage   = { resource = 'rsg-garbage',  duty = 'IsOnRound', base = 8, min = 2, max = 16, level = 0, maxGrade = 2 },
     mechanic  = { resource = 'rsg-mechanic', duty = 'IsOnDuty',  base = 4, min = 2, max = 8,  level = 0, maxGrade = 2 },
+    realestate = { resource = 'rsg-realestate', duty = 'IsOnDuty', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     ambulance = { resource = 'rsg-medic',    duty = 'IsOnDuty',  base = 5, min = 2, max = 10, level = 1, maxGrade = 1 },
     police    = { resource = 'rsg-police',   duty = 'IsOnDuty',  base = 8, min = 2, max = 16, level = 2, maxGrade = 1 },
 }
