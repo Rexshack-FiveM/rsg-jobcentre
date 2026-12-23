@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-jobcentre'
 author 'RexShack'
-version '1.0.1'
+version '1.0.2'
 repository 'https://github.com/Rexshack-FiveM/rsg-jobcentre'
 description 'RSG job centre for FiveM for GTA V Enhanced: applications, limited positions, weekly job reports with promotion and dismissal, holidays, public reviews and staffing by funding'
 shared_scripts { '@rsg-core/shared/locale.lua', '@rsg-core/shared/callback.lua', 'shared/config.lua' }

@@ -1,5 +1,5 @@
 -- What the page shows and asks for.
-local core, fail = JC.core, JC.fail
+local fail = JC.fail
 
 local function atDesk(src)
     local ped = GetPlayerPed(src)

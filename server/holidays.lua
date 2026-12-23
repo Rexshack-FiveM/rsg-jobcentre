@@ -10,12 +10,6 @@ function JC.loadHolidays()
     end
 end
 
-function JC.onHoliday(cid)
-    local today = Score.day(os.time())
-    for _, h in ipairs(JC.holidays[cid] or {}) do if today >= h.start and today < h.start + h.days then return true end end
-    return false
-end
-
 local function employed(cid)
     for _, rows in pairs(JC.staff) do if rows[cid] then return true end end
     return false
