@@ -38,3 +38,9 @@ Logged: hiring (`Config.LogHire`), the weekly reports (`Config.LogReport`), revi
 
 ## 1.0.1: estate agents
 Added the job `realestate` (rsg-realestate). Requires rsg-core 2.17.0.
+
+## 1.1.0: firefighters
+The job centre hires for the fire department (rsg-firefighter, job `fire`): 5 positions at a normal treasury, no citizen level needed, promotion up to Firefighter. Captains are appointed by staff.
+
+## 1.2.0: newspaper round and forklift jobs
+The job centre hires for rsg-newspaper (job `newspaper`) and rsg-forklift (job `forklift`). They are easy jobs to start with, so each has 10 positions at a normal treasury and needs no citizen level. Both grades above the first come with promotion.

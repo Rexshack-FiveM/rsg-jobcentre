@@ -17,12 +17,15 @@ Config.Blip = { sprite = 407, colour = 3, scale = 0.8 } -- false for none
 Config.Jobs = {
     taxi      = { resource = 'rsg-taxi',     duty = 'IsOnShift', base = 6, min = 2, max = 12, level = 0, maxGrade = 2 },
     pizza     = { resource = 'rsg-pizza',    duty = 'IsOnShift', base = 6, min = 2, max = 12, level = 0, maxGrade = 2 },
+    newspaper = { resource = 'rsg-newspaper', duty = 'IsOnShift', base = 10, min = 4, max = 20, level = 0, maxGrade = 2 }, -- easy jobs to start with, so more positions
+    forklift  = { resource = 'rsg-forklift', duty = 'IsOnShift', base = 10, min = 4, max = 20, level = 0, maxGrade = 2 },
     tow       = { resource = 'rsg-tow',      duty = 'IsOnShift', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     salvage   = { resource = 'rsg-salvage',  duty = 'IsOnShift', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     garbage   = { resource = 'rsg-garbage',  duty = 'IsOnRound', base = 8, min = 2, max = 16, level = 0, maxGrade = 2 },
     mechanic  = { resource = 'rsg-mechanic', duty = 'IsOnDuty',  base = 4, min = 2, max = 8,  level = 0, maxGrade = 2 },
     realestate = { resource = 'rsg-realestate', duty = 'IsOnDuty', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     ambulance = { resource = 'rsg-medic',    duty = 'IsOnDuty',  base = 5, min = 2, max = 10, level = 1, maxGrade = 1 },
+    fire      = { resource = 'rsg-firefighter', duty = 'IsOnDuty', base = 5, min = 2, max = 10, level = 0, maxGrade = 1 },
     police    = { resource = 'rsg-police',   duty = 'IsOnDuty',  base = 8, min = 2, max = 16, level = 2, maxGrade = 1 },
 }
 

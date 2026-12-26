@@ -3,7 +3,7 @@
 > **For FiveM for GTA V Enhanced only.**
 
 ## Overview
-Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, tow, salvage, garbage, mechanic, estate agent, ambulance and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
+Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, newspaper, forklift, tow, salvage, garbage, mechanic, estate agent, ambulance, fire department and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
 
 ## Requirements
 rsg-core 2.16.0 and oxmysql. Optional: rsg-economy, rsg-reputation, rsg-target, rsg-admin (log table), rsg-anticheat. Without rsg-reputation everybody has 0 points, so jobs with a `level` above 0 take nobody.
@@ -22,7 +22,7 @@ rsg-core 2.16.0 and oxmysql. Optional: rsg-economy, rsg-reputation, rsg-target, 
 | Reviews | `Weights.reviews` | Average stars, with `Reviews.Prior` 3 star reviews added |
 | Extra holiday | `-Holiday.ExcessPoints` a day | Holiday days above `Allowance` in the 28 days up to that day |
 
-Work points are the reputation points a job gives for the same work, so careful or fast work counts for more. They do not depend on the daily reputation limit. Medics get 1 per revive.
+Work points are the reputation points a job gives for the same work, so careful or fast work counts for more. They do not depend on the daily reputation limit. Medics get 1 per revive, firefighters 1 per finished call.
 
 ## Weekly report
 Runs at `Report.Day`, `Report.Hour` in the server's time zone. A report missed while the server was down runs two minutes after the next start. For each job:
@@ -67,3 +67,9 @@ https://buymeacoffee.com/rexshack · https://rexshack.tebex.store
 
 ## 1.0.1: estate agents
 Added the job `realestate` (rsg-realestate). Requires rsg-core 2.17.0.
+
+## 1.1.0: firefighters
+The job centre hires for the fire department (rsg-firefighter, job `fire`): 5 positions at a normal treasury, no citizen level needed, promotion up to Firefighter. Captains are appointed by staff.
+
+## 1.2.0: newspaper round and forklift jobs
+The job centre hires for rsg-newspaper (job `newspaper`) and rsg-forklift (job `forklift`). They are easy jobs to start with, so each has 10 positions at a normal treasury and needs no citizen level. Both grades above the first come with promotion.
