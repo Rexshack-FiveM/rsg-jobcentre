@@ -19,6 +19,8 @@ Config.Jobs = {
     pizza     = { resource = 'rsg-pizza',    duty = 'IsOnShift', base = 6, min = 2, max = 12, level = 0, maxGrade = 2 },
     newspaper = { resource = 'rsg-newspaper', duty = 'IsOnShift', base = 10, min = 4, max = 20, level = 0, maxGrade = 2 }, -- easy jobs to start with, so more positions
     forklift  = { resource = 'rsg-forklift', duty = 'IsOnShift', base = 10, min = 4, max = 20, level = 0, maxGrade = 2 },
+    armouredvan = { resource = 'rsg-armouredvan', duty = 'IsOnShift', base = 6, min = 2, max = 12, level = 0, maxGrade = 2 },
+    medcourier = { resource = 'rsg-medcourier', duty = 'IsOnShift', base = 6, min = 2, max = 12, level = 0, maxGrade = 2 },
     tow       = { resource = 'rsg-tow',      duty = 'IsOnShift', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     salvage   = { resource = 'rsg-salvage',  duty = 'IsOnShift', base = 5, min = 2, max = 10, level = 0, maxGrade = 2 },
     garbage   = { resource = 'rsg-garbage',  duty = 'IsOnRound', base = 8, min = 2, max = 16, level = 0, maxGrade = 2 },

@@ -3,7 +3,7 @@
 > **For FiveM for GTA V Enhanced only.**
 
 ## Overview
-Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, newspaper, forklift, tow, salvage, garbage, mechanic, estate agent, ambulance, fire department and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
+Hiring, weekly reports, holidays, reviews and staffing for the jobs in `Config.Jobs`: taxi, pizza, newspaper, forklift, armoured van, medicine courier, tow, salvage, garbage, mechanic, estate agent, ambulance, fire department and police. Staff of bars and clubs (rsg-business) are hired by the owner and are not part of it.
 
 ## Requirements
 rsg-core 2.16.0 and oxmysql. Optional: rsg-economy, rsg-reputation, rsg-target, rsg-admin (log table), rsg-anticheat. Without rsg-reputation everybody has 0 points, so jobs with a `level` above 0 take nobody.
@@ -73,3 +73,6 @@ The job centre hires for the fire department (rsg-firefighter, job `fire`): 5 po
 
 ## 1.2.0: newspaper round and forklift jobs
 The job centre hires for rsg-newspaper (job `newspaper`) and rsg-forklift (job `forklift`). They are easy jobs to start with, so each has 10 positions at a normal treasury and needs no citizen level. Both grades above the first come with promotion.
+
+## 1.3.0: armoured van and medicine courier jobs
+The job centre hires for rsg-armouredvan (job `armouredvan`) and rsg-medcourier (job `medcourier`): 6 positions each at a normal treasury, no citizen level needed. Both grades above the first come with promotion.
